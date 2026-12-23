@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phạm Quang Huy | Portfolio kỹ thuật số</title>
+<meta name="description" content="Portfolio môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo của Phạm Quang Huy, sinh viên Sư phạm Tiếng Anh, ULIS.">
+<meta name="theme-color" content="#4d0710">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#gioi-thieu">Bỏ qua phần mở đầu</a>
+<header class="top">
+  <a class="brand" href="#dau-trang"><img src="assets/img/favicon.svg" width="32" height="32" alt="">Huy’s Portfolio</a>
+  <nav aria-label="Các phần">
+    <a href="#gioi-thieu">Giới thiệu</a><a href="#bai-tap">Bài tập</a><a href="#tong-ket">Tổng kết</a>
+  </nav>
+</header>
+
+<main id="dau-trang">
+  <section class="hero">
+    <div class="curtain curtain--l" aria-hidden="true"></div><div class="curtain curtain--r" aria-hidden="true"></div>
+    <canvas id="dust" aria-hidden="true"></canvas>
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="hero__course">Portfolio kỹ thuật số môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</p>
+        <h1><span>Phạm</span> <span>Quang Huy</span></h1>
+        <p class="hero__tag">Một học kỳ, sáu chương, và một nhân vật chính đang tập làm thầy giáo tiếng Anh.</p>
+        <p class="hero__intro">Mình học Sư phạm Tiếng Anh tại Trường Đại học Ngoại ngữ, ĐHQGHN. Đây là nơi mình kể lại cách mình học dùng công nghệ số và AI.</p>
+        <div class="hero__cta">
+          <a class="btn btn--gold" href="#bai-tap">Xem bài tập</a>
+          <a class="btn btn--line" href="#gioi-thieu">Đọc lời tự sự</a>
+        </div>
+        <ul class="tickets">
+          <li>Lớp QH2026.E5</li><li>MSSV 26040057</li><li>Sư phạm Tiếng Anh</li>
+        </ul>
+      </div>
+      <figure class="poster">
+        <div class="poster__frame"><img src="assets/img/huy.webp" width="800" height="1200" alt="Phạm Quang Huy mặc vest đen, khoanh tay" fetchpriority="high"></div>
+        <figcaption>Phạm Quang Huy trong vai chính</figcaption>
+      </figure>
+    </div>
+    <ul class="wrap marquee">
+      <li><b data-count="6">6</b>bài tập</li>
+      <li><b data-count="32">32</b>trang báo cáo</li>
+      <li><b data-count="3">3</b>mức prompt đem so</li>
+      <li><b data-count="5">5</b>prompt mẫu cho giáo viên</li>
+    </ul>
+  </section>
+
+  <section class="about wrap" id="gioi-thieu">
+    <h2>Giới thiệu bản thân</h2>
+    <div class="book reveal">
+      <div class="book__page book__page--l">
+        <p class="drop">Xin chào, mình là Phạm Quang Huy, sinh viên ngành Sư phạm Tiếng Anh, Trường Đại học Ngoại ngữ, ĐHQGHN.</p>
+        <p>Mình coi học kỳ này như một cuốn phim: mỗi bài tập là một cảnh, có cảnh quay một lần là xong, có cảnh phải quay lại nhiều lần mới ưng.</p>
+        <p>Sau này đứng lớp, mình muốn dùng công nghệ để bài học gần với người học hơn, còn phần dẫn dắt và thấu hiểu vẫn là việc của người thầy.</p>
+        <p class="sign">Huy</p>
+      </div>
+      <div class="book__page book__page--r">
+        <figure class="polaroid"><img src="assets/img/huy.webp" width="800" height="1200" alt="Chân dung Phạm Quang Huy" loading="lazy"><figcaption>mình đây</figcaption></figure>
+        <h3>Mục tiêu học tập và định hướng</h3>
+        <ul>
+          <li>Trở thành giáo viên tiếng Anh biết dùng công cụ số một cách có chọn lọc.</li>
+          <li>Tự tạo được học liệu phù hợp với từng người học.</li>
+          <li>Giữ liêm chính học thuật khi làm việc cùng AI.</li>
+        </ul>
+        <h3>Mục tiêu của portfolio</h3>
+        <ul>
+          <li>Lưu lại sản phẩm và quá trình của cả sáu bài.</li>
+          <li>Nhìn lại mình đã tiến bộ ở đâu và còn thiếu gì.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="bai-tap">
+    <div class="wrap">
+      <h2>Giá sách sáu bài tập</h2>
+      <p class="lead">Mỗi cuốn là một bài tập. Bấm vào gáy sách để rút ra đọc mục tiêu, cách làm, minh chứng và báo cáo PDF.</p>
+      <div class="shelf reveal"><a class="spine spine--1" href="assets/pdf/bai-1.pdf" data-n="1" aria-haspopup="dialog"><span>Tệp và thư mục</span><b>1</b></a><a class="spine spine--2" href="assets/pdf/bai-2.pdf" data-n="2" aria-haspopup="dialog"><span>Học liệu cùng AI</span><b>2</b></a><a class="spine spine--3" href="assets/pdf/bai-3.pdf" data-n="3" aria-haspopup="dialog"><span>Viết prompt</span><b>3</b></a><a class="spine spine--4" href="assets/pdf/bai-4.pdf" data-n="4" aria-haspopup="dialog"><span>Hợp tác trực tuyến</span><b>4</b></a><a class="spine spine--5" href="assets/pdf/bai-5.pdf" data-n="5" aria-haspopup="dialog"><span>Sáng tạo nội dung</span><b>5</b></a><a class="spine spine--6" href="assets/pdf/bai-6.pdf" data-n="6" aria-haspopup="dialog"><span>AI có trách nhiệm</span><b>6</b></a></div>
+      <ul class="tools" aria-label="Công cụ đã dùng">
+        <li>File Explorer</li><li>Claude</li><li>Gemini</li><li>DALL-E 3</li><li>Canva AI</li><li>Trello</li><li>Google Docs</li><li>Google Drive</li><li>Zalo</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="why wrap">
+    <h2>Vì sao công nghệ số quan trọng với mình</h2>
+    <div class="trio">
+      <article class="reveal"><h3>AI là trợ giảng</h3><p>AI giúp mình soạn nhanh và cá nhân hóa học liệu. Người kiểm tra và chịu trách nhiệm vẫn là mình.</p></article>
+      <article class="reveal"><h3>Làm nhóm cần công cụ rõ ràng</h3><p>Một bảng việc và một tài liệu chung giúp mọi người biết ai làm gì mà không phải hỏi đi hỏi lại.</p></article>
+      <article class="reveal"><h3>Liêm chính đi trước tiện lợi</h3><p>Muốn dạy học sinh dùng AI đúng cách thì trước hết mình phải làm đúng.</p></article>
+    </div>
+  </section>
+
+  <section class="end" id="tong-ket">
+    <div class="wrap">
+      <p class="end__title" aria-hidden="true">The End</p>
+      <h2>Tổng kết</h2>
+      <div class="trio">
+        <article class="reveal"><h3>Cảm nhận</h3><p>Ban đầu mình nghĩ đây là môn về thao tác máy tính. Làm xong sáu bài, mình thấy nó là môn học cách tự chịu trách nhiệm với thứ mình tạo ra.</p></article>
+        <article class="reveal"><h3>Điều mình mang theo</h3><p>Quản lý tệp gọn gàng, viết prompt có vai trò và yêu cầu rõ ràng, kiểm chứng mọi thứ AI đưa ra, công khai phần AI đã hỗ trợ.</p></article>
+        <article class="reveal"><h3>Thách thức</h3><p>Sắp xếp thời gian làm nhóm, viết prompt đủ chi tiết, và sửa lại đầu ra của AI cho đúng với giọng của mình.</p></article>
+      </div>
+      <blockquote class="reveal">“Sometimes, the act of being stuck is a necessary pause, a moment to gather strength before moving forward.”<cite>Halfway to Everywhere, bài luận của mình ở Bài 6</cite></blockquote>
+      <p class="thanks">Cảm ơn bạn đã xem đến cuối phim.</p>
+      <a class="btn btn--gold" href="#dau-trang">Chiếu lại từ đầu</a>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Phạm Quang Huy, QH2026.E5</footer>
+
+<dialog class="bk" id="bk" aria-labelledby="bkTitle">
+  <div class="bk__stage">
+    <div class="bk__book" id="bkBook">
+      <div class="bk__board" aria-hidden="true"></div>
+      <div class="bk__spine" id="bkSpine" aria-hidden="true"></div>
+      <div class="bk__page">
+        <p class="bk__no" id="bkNo"></p>
+        <h3 id="bkTitle"></h3>
+        <p id="bkDesc"></p>
+        <dl id="bkFacts"></dl>
+        <h4>Cách làm</h4>
+        <ol class="steps" id="bkSteps"></ol>
+        <div class="bk__actions">
+          <button type="button" class="btn btn--red" id="bkRead">Đọc báo cáo</button>
+          <a class="btn" id="bkDl" download>Tải PDF</a>
+        </div>
+      </div>
+      <div class="bk__cover" id="bkCover">
+        <div class="bk__front" aria-hidden="true"><b id="bkCoverNo"></b><span id="bkCoverName"></span></div>
+        <div class="bk__inside">
+          <div class="bk__proof" id="bkProof">
+            <button type="button" class="bk__shot" id="bkShot" aria-label="Phóng to ảnh"><img id="bkImg" src="assets/img/b1-1.webp" alt=""></button>
+            <p id="bkCap"></p>
+            <div class="bk__thumbs" id="bkThumbs"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="bk__close" id="bkClose">Cất sách</button>
+</dialog>
+
+<dialog class="lb" id="lb" aria-label="Xem ảnh">
+  <img id="lbImg" src="" alt="">
+  <p id="lbCap"></p>
+  <div><button type="button" id="lbPrev">Ảnh trước</button><button type="button" id="lbNext">Ảnh sau</button><button type="button" id="lbClose">Đóng</button></div>
+</dialog>
+
+<dialog class="pv" id="pv" aria-labelledby="pvTitle">
+  <header class="pv__bar">
+    <h2 id="pvTitle"></h2>
+    <div class="pv__tools">
+      <output id="pvCount"></output>
+      <button type="button" id="pvOut" aria-label="Thu nhỏ">−</button><output id="pvZoom">100%</output><button type="button" id="pvIn" aria-label="Phóng to">+</button>
+      <a id="pvDl" download>Tải PDF</a>
+      <button type="button" id="pvClose" class="pv__close">Đóng</button>
+    </div>
+  </header>
+  <i class="pv__line"><b id="pvLine"></b></i>
+  <div class="pv__body"><nav class="pv__side" id="pvSide" aria-label="Các trang"></nav><div class="pv__pages" id="pvPages" tabindex="0"></div></div>
+</dialog>
+<script>window.BAI=[{"kind": "Máy tính và thiết bị ngoại vi", "title": "Thao tác cơ bản với tệp và thư mục", "desc": "Mười hai thao tác trên File Explorer, làm trong một thư mục thực hành mang tên mình.", "goal": "Tạo, đổi tên, sao chép, di chuyển, xóa và khôi phục tệp đúng cách.", "tools": "File Explorer (Windows)", "result": "Thư mục ThucHanh_PhamQuangHuy với thư mục con TaiLieu.", "steps": ["Tạo thư mục thực hành, tạo tệp GhiChu.txt rồi đổi tên thành GhiChuQuanTrong.txt.", "Tạo thư mục con TaiLieu, sao chép và cắt dán tệp vào đó.", "Xóa tạm, xóa vĩnh viễn bằng Shift + Delete và khôi phục từ Thùng rác."], "caps": ["Đặt tên thư mục", "Đổi tên tệp", "Thư mục TaiLieu", "Di chuyển tệp", "Xóa vĩnh viễn", "Thùng rác"], "imgs": [["assets/img/b1-1.webp", "Đặt tên thư mục"], ["assets/img/b1-2.webp", "Đổi tên tệp"], ["assets/img/b1-3.webp", "Thư mục TaiLieu"], ["assets/img/b1-4.webp", "Di chuyển tệp"], ["assets/img/b1-5.webp", "Xóa vĩnh viễn"], ["assets/img/b1-6.webp", "Thùng rác"]]}, {"kind": "Dữ liệu và thông tin", "title": "Tạo học liệu cá nhân hóa cho việc học ngôn ngữ với AI", "desc": "Một bộ học liệu tiếng Anh trình độ B1+ về chủ đề du học, tạo cùng Claude.", "goal": "Thiết kế bài đọc, ngữ pháp, từ vựng, nói và viết theo hồ sơ một người học cụ thể.", "tools": "Claude", "result": "Bộ học liệu, nhật ký prompt và 5 prompt mẫu cho giáo viên.", "steps": ["Phỏng vấn để lập hồ sơ người học: trình độ, mục tiêu, lỗi hay gặp.", "Sinh bài đọc, bài ngữ pháp, từ vựng, nói và viết theo hồ sơ đó.", "Cho AI đóng vai chuyên gia khảo thí để kiểm định, rồi tự giải lại và sửa."], "caps": ["Trang 1: hồ sơ và bài đọc", "Trang 2: nhật ký prompt", "Trang 3: prompt mẫu"], "imgs": [["assets/img/b2-1.webp", "Trang 1: hồ sơ và bài đọc"], ["assets/img/b2-2.webp", "Trang 2: nhật ký prompt"], ["assets/img/b2-3.webp", "Trang 3: prompt mẫu"]]}, {"kind": "Trí tuệ nhân tạo", "title": "Viết prompt hiệu quả cho kỹ năng viết luận", "desc": "Ba tác vụ viết luận, mỗi tác vụ thử ba mức prompt: cơ bản, cải tiến và nâng cao.", "goal": "Hiểu vì sao một prompt cho kết quả tốt hơn prompt khác.", "tools": "Công cụ AI hội thoại", "result": "Bảng so sánh ba mức prompt và quy trình C-R-O-F-T.", "steps": ["Viết prompt cơ bản, rồi thêm yêu cầu về độ dài và cấu trúc.", "Bản nâng cao dùng vai chuyên gia, suy luận từng bước và ví dụ mẫu.", "So sánh kết quả, rút ra công thức: Context, Role, Objective, Format, Target."], "caps": ["Prompt nâng cao", "Bảng so sánh kết quả"], "imgs": [["assets/img/b3-1.webp", "Prompt nâng cao"], ["assets/img/b3-2.webp", "Bảng so sánh kết quả"]]}, {"kind": "Giao tiếp và hợp tác số", "title": "Hợp tác trực tuyến cho dự án nhóm", "desc": "Chuẩn bị Moderating Forum 2 của môn Tiếng Anh đương đại 1 với vai trò thành viên.", "goal": "Dùng đúng công cụ để nhóm nắm việc, viết chung và không trễ hạn.", "tools": "Trello, Google Docs, Google Drive, Zalo", "result": "Phần việc cá nhân hoàn thành đúng tiến độ và báo cáo về khó khăn, cách xử lý.", "steps": ["Nhận việc trên Trello, tự đặt hạn sớm hơn hạn chung.", "Soạn kịch bản trên Google Docs, lưu slide và tài liệu trên Drive.", "Trao đổi qua Zalo, chạy thử trước buổi diễn đàn."], "caps": ["Bảng Trello", "Thư mục Drive", "Lịch sử chỉnh sửa tài liệu"], "imgs": [["assets/img/b4-1.webp", "Bảng Trello"], ["assets/img/b4-2.webp", "Thư mục Drive"], ["assets/img/b4-3.webp", "Lịch sử chỉnh sửa tài liệu"]]}, {"kind": "Sáng tạo nội dung số", "title": "Infographic hỗ trợ người học mắc ADHD và khó đọc", "desc": "Nội dung và hình minh họa cho infographic giáo dục hòa nhập, làm với ba công cụ AI.", "goal": "Kết hợp AI tạo chữ, tạo ảnh và dàn trang, rồi tự biên tập lại.", "tools": "Gemini, DALL-E 3, Canva AI", "result": "Nội dung bốn phần, hình minh họa lớp học và phân tích vai trò của AI.", "steps": ["Gemini lập dàn ý bốn phần và viết gạch đầu dòng ngắn.", "DALL-E 3 vẽ lớp học, chỉnh prompt để hình gọn và không ai bị tách riêng.", "Dàn trang trên Canva, sửa tay lưới, phông chữ Railey và Faustina."], "caps": ["Minh họa lần 1 (AI tạo)", "Minh họa sau khi chỉnh (AI tạo)", "Dàn ý từ Gemini", "Gạch đầu dòng từ Gemini"], "imgs": [["assets/img/b5-1.webp", "Minh họa lần 1 (AI tạo)"], ["assets/img/b5-2.webp", "Minh họa sau khi chỉnh (AI tạo)"], ["assets/img/b5-3.webp", "Dàn ý từ Gemini"], ["assets/img/b5-4.webp", "Gạch đầu dòng từ Gemini"]]}, {"kind": "Đạo đức và liêm chính", "title": "Sử dụng AI có trách nhiệm trong học tập", "desc": "Tìm hiểu chính sách của ULIS, viết một bài luận tiếng Anh có AI hỗ trợ và đặt nguyên tắc cho mình.", "goal": "Vạch rõ ranh giới giữa được hỗ trợ và gian lận học thuật.", "tools": "Claude", "result": "Bài luận “Halfway to Everywhere”, bộ nguyên tắc cá nhân và infographic.", "steps": ["AI chỉ gợi ý hướng viết, lập dàn ý và rà soát ngôn ngữ.", "Tự viết bài, thay ví dụ khuôn mẫu bằng trải nghiệm thật.", "Phân tích đạo đức, sở hữu trí tuệ và viết bộ nguyên tắc."], "caps": ["Infographic nguyên tắc dùng AI", "Dàn ý bài luận"], "imgs": [["assets/img/b6-1.webp", "Infographic nguyên tắc dùng AI"], ["assets/img/b6-2.webp", "Dàn ý bài luận"]]}];window.PAGES={"1":[[1092,1544],[1092,1544],[1092,1544],[1092,1544],[1092,1544]],"2":[[1092,1544],[1092,1544],[1092,1544]],"3":[[1122,1452],[1122,1452],[1122,1452],[1122,1452],[1122,1452],[1122,1452]],"4":[[1122,1452],[1122,1452],[1122,1452],[1122,1452],[1122,1452],[1122,1452]],"5":[[1122,1452],[1122,1452],[1122,1452],[1122,1452],[1122,1452],[1122,1452]],"6":[[1122,1452],[1122,1452],[1122,1452],[1122,1452],[1122,1452],[1122,1452]]}</script>
+<script src="js/main.js"></script>
+</body>
+</html>
