@@ -104,7 +104,7 @@
     fill(n);
     $('#bkCoverNo').textContent = n;
     $('#bkCoverName').textContent = $('span', spine).textContent;
-    const pull = spine.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(-64px)' }], { duration: calm ? 1 : 260, easing: 'ease-out', fill: 'forwards' });
+    const pull = spine.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(56px)' }], { duration: calm ? 1 : 260, easing: 'ease-out', fill: 'forwards' });
     await pull.finished;
     bk.showModal();
     const wide = innerWidth > 700;
@@ -113,13 +113,13 @@
     // màn hẹp chỉ thấy một trang nên minh chứng nằm chung trang chữ
     if (wide) $('.bk__inside').append($('#bkProof'));
     else $('.bk__page').insertBefore($('#bkProof'), $('.bk__actions'));
-    const r = spine.getBoundingClientRect(), s = r.height / h, t = r.width / s;
+    const r = spine.getBoundingClientRect(), s = r.width / h, t = r.height / s;
     bk.style.cssText = `--w:${w}px;--h:${h}px;--t:${t}px;--k:${1 / s};--c:${getComputedStyle(spine).backgroundColor}`;
     $('#bkSpine').innerHTML = `<i></i><span>${$('span', spine).textContent}</span><b>${n}</b>`;
-    const dx = r.left + r.width / 2 - innerWidth / 2 + r.width / 2, dy = r.top + r.height / 2 - innerHeight / 2;
-    const from = `translate3d(${dx}px, ${dy}px, 0px) scale3d(${s}, ${s}, ${s}) translateZ(${-w / 2}px) rotateY(90deg)`;
-    const mid = 'translate3d(0px, 0px, 0px) scale3d(1, 1, 1) translateZ(0px) rotateY(0deg)';
-    const open = `translate3d(${wide ? w / 2 : 0}px, 0px, 0px) scale3d(1, 1, 1) translateZ(0px) rotateY(0deg)`;
+    const dx = r.left + r.width / 2 - innerWidth / 2, dy = r.top + r.height / 2 - innerHeight / 2 - r.height / 2;
+    const from = `translate3d(${dx}px, ${dy}px, 0px) scale3d(${s}, ${s}, ${s}) rotateZ(-90deg) translateZ(${-w / 2}px) rotateY(90deg)`;
+    const mid = 'translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateZ(0deg) translateZ(0px) rotateY(0deg)';
+    const open = `translate3d(${wide ? w / 2 : 0}px, 0px, 0px) scale3d(1, 1, 1) rotateZ(0deg) translateZ(0px) rotateY(0deg)`;
     cur = { spine, pull, from, mid, open, n };
     spine.style.visibility = 'hidden';
     bk.classList.remove('out');
@@ -155,7 +155,7 @@
     ]);
     await play(book, [{ transform: mid }, { transform: from }], 650);
     cleanup();
-    spine.animate([{ transform: 'translateY(-64px)' }, { transform: 'translateY(0)' }], { duration: calm ? 1 : 260, easing: 'ease-in' });
+    spine.animate([{ transform: 'translateX(56px)' }, { transform: 'translateX(0)' }], { duration: calm ? 1 : 260, easing: 'ease-in' });
     spine.focus({ preventScroll: true });
   }
 
