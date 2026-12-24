@@ -1,0 +1,60 @@
+/* hiệu ứng và tương tác thêm */
+#sparks { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 40; pointer-events: none; }
+.reelbar { position: fixed; left: 0; bottom: 0; z-index: 35; height: 12px; width: 100%; transform-origin: left; transform: scaleX(var(--p, 0)); background: repeating-linear-gradient(90deg, var(--gold) 0 14px, var(--deep) 14px 20px); border-top: 3px solid var(--deep); pointer-events: none; }
+.spot { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(18rem 18rem at var(--mx, 72%) var(--my, 30%), rgba(255, 226, 160, .22), transparent 70%); }
+.hero__grid, .marquee { z-index: 2; }
+.hero h1 i { display: inline-block; font-style: normal; }
+
+/* phụ đề phim */
+.sub { position: fixed; left: 50%; bottom: 1.3rem; z-index: 36; translate: -50% 0; width: max-content; max-width: min(36rem, 100% - 9rem); margin: 0; padding: .35rem 1rem; border-radius: 6px; background: rgba(20, 1, 4, .86); color: #ffe38a; font-size: .92rem; line-height: 1.5; text-align: center; opacity: 0; transition: opacity .35s; pointer-events: none; }
+.sub.show { opacity: 1; }
+.ctl { position: fixed; right: .7rem; bottom: 1.3rem; z-index: 37; display: flex; gap: .4rem; }
+.ctl button { width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 2px solid var(--gold); background: var(--deep); color: var(--gold); font-weight: 700; font-size: .85rem; }
+.ctl button[aria-pressed="false"] { opacity: .5; text-decoration: line-through; }
+
+/* sticker kéo được */
+section.about, section.why, section.craft, .skills, .end { position: relative; }
+.stick { position: absolute; z-index: 6; width: var(--w, 6rem); padding: 0; cursor: grab; touch-action: none; user-select: none; filter: drop-shadow(0 8px 10px rgba(43, 16, 18, .35)); transition: scale .15s; }
+.stick svg { display: block; width: 100%; height: auto; rotate: var(--r, 0deg); pointer-events: none; }
+.stick:hover { scale: 1.08; }
+.stick.held { cursor: grabbing; scale: 1.16; z-index: 25; }
+
+/* giá sách: dấu đã đọc và nút chọn ngẫu nhiên */
+.shelftools { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+.shelftools output { font: italic 600 1.1rem var(--head); color: var(--red); }
+.spine.read::after { content: 'đã đọc'; position: absolute; right: 4.2rem; top: -6px; padding: .15rem .45rem .8rem; background: var(--gold); color: var(--deep); font: 700 .68rem/1.2 var(--body); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 74%, 0 100%); }
+
+/* lật polaroid */
+.polaroid { cursor: pointer; transition: transform .6s; transform-style: preserve-3d; position: relative; }
+.polaroid::after { content: attr(data-back); position: absolute; inset: 0; display: grid; place-content: center; padding: 1rem; text-align: center; background: #fff; font: italic 600 1rem/1.5 var(--head); color: var(--red); transform: rotateY(180deg); backface-visibility: hidden; }
+.polaroid > * { backface-visibility: hidden; }
+.polaroid.flip { transform: rotate(3deg) rotateY(180deg); }
+
+/* kệ bỏng ngô */
+.pop-btn { margin: 0 0 1.5rem; }
+
+@media (max-width: 52rem) {
+  .stick { width: calc(var(--w, 6rem) * .62); }
+  .stick.wide { display: none; }
+  .sub { bottom: 4.4rem; max-width: calc(100% - 1.5rem); font-size: .84rem; }
+  .ctl { bottom: 1rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1 i { animation: letter .6s cubic-bezier(.3, 1.6, .5, 1) backwards; animation-delay: calc(1.3s + var(--i) * 60ms); }
+  .stick.idle svg { animation: sway 4s ease-in-out infinite; }
+  .stick.clap svg .top-arm { animation: clap .5s ease-in; }
+  .marks.in li { animation: dangle 3s ease-in-out 2; }
+  .shaking { animation: quake .45s; }
+}
+@keyframes letter { from { opacity: 0; translate: 0 -40px; rotate: -18deg; } }
+@keyframes sway { 50% { translate: 0 -10px; rotate: 5deg; } }
+@keyframes clap { 0%, 100% { transform: none; } 45% { transform: rotate(-26deg); } 70% { transform: rotate(2deg); } }
+@keyframes dangle { 50% { transform: translateX(8px); } }
+@keyframes quake { 25% { translate: -6px 2px; } 50% { translate: 5px -2px; } 75% { translate: -3px 1px; } }
+
+/* điện thoại: dồn sticker lên mép trên của mục để không đè tiêu đề */
+@media (max-width: 52rem) {
+  .about .stick.glasses, .skills .stick.book, .craft .stick.clap, .end .stick.corn, .end .stick.ticket { top: .4rem !important; width: 3.4rem; }
+  .end .stick.corn { left: 4% !important; width: 2.8rem; }
+  .end .stick.ticket { right: 4% !important; width: 4.6rem; }
+}
